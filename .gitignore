@@ -1,0 +1,39 @@
+# Build tools, compiled output and local caches
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+*.jar
+!kit/lib/*.jar
+*.aar
+/unpack/
+/check/
+/classes/
+/dex/
+/fast/
+/rt/
+/test-adapter/
+/build/
+/.gradle/
+/.idea/
+__pycache__/
+*.pyc
+# Credentials and local configuration
+*.p12
+*.jks
+*.keystore
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+.pw
+.env
+.env.*
+local.properties
+sign.sh
+signlog*
+# Private test material
+*.log
+private/
