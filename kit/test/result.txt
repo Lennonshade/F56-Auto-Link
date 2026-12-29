@@ -1,0 +1,71 @@
+F56 Auto Link 16.0   |   Simulated Android 17 and static APK checks
+No live MINI, physical phone, Bluetooth or USB test performed.
+kit/lib/aidl.jar: OK
+kit/lib/api.jar: OK
+kit/lib/provider.jar: OK
+kit/lib/shared.jar: OK
+rt/deps/annotation-1.7.0.jar: OK
+rt/deps/annotation-jvm-1.7.0.jar: OK
+rt/deps/annotations-13.0.jar: OK
+rt/deps/annotations-4.18.1.jar: OK
+rt/deps/asm-9.11.1.jar: OK
+rt/deps/asm-commons-9.11.1.jar: OK
+rt/deps/asm-tree-9.11.1.jar: OK
+rt/deps/auto-value-annotations-1.11.1.jar: OK
+rt/deps/bcprov-jdk18on-1.82.jar: OK
+rt/deps/conscrypt-openjdk-uber-2.8.0.jar: OK
+rt/deps/espresso-idling-resource-3.7.0.jar: OK
+rt/deps/failureaccess-1.0.3.jar: OK
+rt/deps/guava-33.4.8-jre.jar: OK
+rt/deps/hamcrest-core-1.3.jar: OK
+rt/deps/icu4j-79.1.jar: OK
+rt/deps/javax.annotation-api-1.3.2.jar: OK
+rt/deps/javax.inject-1.jar: OK
+rt/deps/jspecify-1.0.1.jar: OK
+rt/deps/junit-4.13.2.jar: OK
+rt/deps/junit-4.18.1.jar: OK
+rt/deps/kotlin-stdlib-1.9.21.jar: OK
+rt/deps/monitor-1.8.0.jar: OK
+rt/deps/nativeruntime-4.18.1.jar: OK
+rt/deps/nativeruntime-dist-compat-1.0.20.jar: OK
+rt/deps/pluginapi-4.18.1.jar: OK
+rt/deps/plugins-maven-dependency-resolver-4.18.1.jar: OK
+rt/deps/resources-4.18.1.jar: OK
+rt/deps/robolectric-4.18.1.jar: OK
+rt/deps/sandbox-4.18.1.jar: OK
+rt/deps/shadowapi-4.18.1.jar: OK
+rt/deps/shadows-framework-4.18.1.jar: OK
+rt/deps/snakeyaml-2.4.jar: OK
+rt/deps/sqlite4java-1.0.392.jar: OK
+rt/deps/test-parameter-injector-1.25.jar: OK
+rt/deps/tracing-1.1.0.jar: OK
+rt/deps/utils-4.18.1.jar: OK
+rt/deps/utils-reflector-4.18.1.jar: OK
+rt/framework.jar: OK
+rt/android-all-instrumented-17-robolectric-16653203-i7.jar: OK
+JUnit version 4.13.2
+
+Synthetic day 1400x540 JPEG bytes. Old Q30 29698, dial Q15 19793, slow link Q11 16181
+Synthetic night 1400x540 JPEG bytes. Old Q30 33982, dial Q15 22325, slow link Q11 18376
+....
+Time: 13.073
+
+OK (83 tests)
+
+Verified using v3 scheme (APK Signature Scheme v3): true
+package: name='uk.mirrorlab.autolink' versionCode='16' versionName='16.0' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+minSdkVersion:'34'
+targetSdkVersion:'37'
+Manifest, permissions, app registration, dimension and offset hooks verified.
+API 37, foreground permission, capture service and frame interface verified.
+v16 dedicated mode, provider guard, receiver launch, permission boundaries and both frame paths verified.
+Dial list, enter and selection bindings, focus ID and key path verified.
+Private direct service and alternate route guards verified.
+Direct routes, connection methods, wake lock and recovery verified.
+USB and Bluetooth ports, private services, action ownership, new UI, adaptive icon and 48 px car icon verified.
+v16 adaptive picture, rotary profiles, no wireless touch module or Bluetooth, Wi-Fi or recording permissions verified.
+v16 image callback, attempt token, transport recovery, scoped MINI announcement and timing guards verified.
+Open Headunit 4.2.2 source match for all six reviewed input files.
+Static check passed for signed wheel steps and rotary event ID 65536.
+ZIP alignment and compiled classes4.dex verified on the signed APK. Android package and signing certificate match v15.
+Dial.java, Picture.java and MapHost.java are unchanged from v15.
